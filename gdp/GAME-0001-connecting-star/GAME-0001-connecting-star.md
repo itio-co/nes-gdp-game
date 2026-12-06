@@ -12,7 +12,7 @@ source_wish_ids: []
 target_version: 0.9.0
 author: Grok Bot (story nes-090-case02-drawer7-gdd)
 created: 2026-12-05T14:41:00+07:00
-seed_rev: 11
+seed_rev: 12
 uses: []
 used_by: [EVENT-0002]
 pr_url: https://github.com/itio-co/nes-gdp-game/pull/1
