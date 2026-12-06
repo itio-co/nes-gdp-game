@@ -12,7 +12,7 @@ source_wish_ids: []
 target_version:
 author: Grok Bot (story nes-090-gdp-0007-bulb)
 created: 2026-12-05T15:42:00+07:00
-seed_rev: 4
+seed_rev: 5
 uses: []
 used_by: [EVENT-0005]
 pr_url: https://github.com/itio-co/nes-gdp-game/pull/6
