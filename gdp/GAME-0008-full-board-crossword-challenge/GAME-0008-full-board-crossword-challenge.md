@@ -12,7 +12,7 @@ source_wish_ids: []
 target_version:
 author: Grok Bot (revision: ENABLE DAWG binary snapshot)
 created: 2026-12-05T18:45:00+07:00
-seed_rev: 12
+seed_rev: 13
 uses: []
 used_by: []
 pr_url: https://github.com/itio-co/nes-gdp-game/pull/8
