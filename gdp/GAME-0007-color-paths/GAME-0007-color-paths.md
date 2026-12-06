@@ -12,7 +12,7 @@ source_wish_ids: []
 target_version:
 author: Grok Bot (extracted from EVENT-0005 so the event can reference a game)
 created: 2026-12-05T16:45:00+07:00
-seed_rev: 3
+seed_rev: 4
 uses: []
 used_by: [EVENT-0005, FEATURE-0001]
 pr_url: https://github.com/itio-co/nes-gdp-game/pull/7
