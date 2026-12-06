@@ -12,7 +12,7 @@ source_wish_ids: []
 target_version:
 author: Grok Bot (revision: level-1 4 items, 1-star floor, later weight limit)
 created: 2026-12-05T14:42:00+07:00
-seed_rev: 8
+seed_rev: 9
 uses: []
 used_by: [EVENT-0002]
 pr_url: https://github.com/itio-co/nes-gdp-game/pull/2
