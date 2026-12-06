@@ -12,7 +12,7 @@ source_wish_ids: []
 target_version:
 author: Grok Bot (revision: difficulty table; rope physics and 2D renderer decided)
 created: 2026-12-05T20:29:00+07:00
-seed_rev: 4
+seed_rev: 5
 uses: []
 used_by: [EVENT-0002]
 pr_url: https://github.com/itio-co/nes-gdp-game/pull/9
