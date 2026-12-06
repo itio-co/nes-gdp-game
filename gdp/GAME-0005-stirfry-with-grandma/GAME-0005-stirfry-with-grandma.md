@@ -12,7 +12,7 @@ source_wish_ids: []
 target_version: 0.9.0
 author: Grok Bot (revision: book-reward decisions t162u)
 created: 2026-12-05T15:17:00+07:00
-seed_rev: 7
+seed_rev: 8
 uses: []
 used_by: [EVENT-0002]
 pr_url: https://github.com/itio-co/nes-gdp-game/pull/5
