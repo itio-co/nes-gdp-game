@@ -3,7 +3,7 @@ id: GAME-0011
 title: ซูโดกุแบบต้นฉบับ — Sudoku Original
 title_en: Sudoku Original
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core, settings, rules, gamification, item, profile, sudoku]
 gdd_modules: []
@@ -24,7 +24,7 @@ kido_story:
 |---|---|
 | ประเภท | เกม (`game`) — กลไกใช้ซ้ำได้ เป็นฐานของซูโดกุแบบอื่น (variant) ที่จะแยกเป็น GDP ของตัวเองทีหลัง |
 | ชื่อภาษาอังกฤษ / ชื่อในเกม | Sudoku Original |
-| สถานะ | `proposed` ในไฟล์ตอนเปิด PR แล้วเปลี่ยนเป็น `accepted` ตามคำสั่งเจ้าของ (การ์ด t257s1165) |
+| สถานะ | `accepted` — เจ้าของสั่งเปิด PR, accept และส่งให้ NES-GDD (การ์ด t257s1165, 17 ธันวาคม 2026) |
 | วันที่ | 17 ธันวาคม 2026 (revision 3: เจ้าของเลือกใช้ค่าที่เสนอไว้กับคำถามที่ค้าง 3 ข้อ ตามการ์ด t257s1165 · revision 2: คำตอบเจ้าของ t252u ทั้ง 6 ข้อ และให้ Profile เป็น Common Module ตาม t254u) |
 | รหัสโมดูลที่เสนอ | `sudoku` ที่ `src/modules/sudoku/` เป็นงานของ Never Ending Game |
 | พึ่งพา | โมดูลกลาง `profile` 0.1.0 (มีแล้วในเกม 0.12.3) และระบบความสำเร็จใน `gamification` (มีอยู่แล้ว แต่อาจต้องเพิ่มรางวัลแบบสติกเกอร์) |
