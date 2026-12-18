@@ -4,7 +4,7 @@ legacy_id: GDP-0005
 title: เกมเงาโคม — หมุนแผ่นฉลุให้เงาเป็นตัวเลข
 title_en: Lantern Shadow
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core, event-core, lantern-shadow]
 gdd_modules: []
@@ -25,7 +25,7 @@ kido_story: https://gitlab.com/itio-io/kido-brain/-/tree/never-ending-story/neve
 |---|---|
 | ประเภท | เกม (`game`) — กลไกใช้ซ้ำได้ การผูกอีเวนต์อยู่ที่ GDP ของอีเวนต์ |
 | ชื่อภาษาอังกฤษ | Lantern Shadow |
-| สถานะ | `proposed` ในไฟล์ |
+| สถานะ | `accepted` — เจ้าของสั่งเปลี่ยนสถานะเป็น accepted ทั้งหมด 19 GDP แล้ว merge (t271u, 18 ธันวาคม 2026) |
 | วันที่ | 5 ธันวาคม 2026 (seed_rev 8: กฎปลดล็อกเมื่อผ่านครั้งแรก t138u; โคมอาจรับแผ่นหมุนดาวเป็นแผ่นฉลุ หมุนแผ่นนั้นจนเงาเป็นรูป ข้อมูลคดีอยู่ใน GDP ของอีเวนต์) |
 | รหัสโมดูลที่เสนอ | `lantern-shadow` |
 | ถูกใช้โดย | EVENT-0002 คดี 02 «ลิ้นชักหมายเลข 7» (The Seventh Drawer) |
