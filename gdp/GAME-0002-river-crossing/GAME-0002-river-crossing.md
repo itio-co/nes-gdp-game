@@ -4,7 +4,7 @@ legacy_id: GDP-0003
 title: ข้ามแม่น้ำและบริหารทรัพยากร
 title_en: River Crossing
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core]
 gdd_modules: []
@@ -25,7 +25,7 @@ kido_story: https://gitlab.com/itio-io/kido-brain/-/tree/never-ending-story/neve
 |---|---|
 | ประเภท | เกม (`game`) — กลไกใช้ซ้ำได้ การผูกอีเวนต์อยู่ที่ GDP ของอีเวนต์ |
 | ชื่อภาษาอังกฤษ | River Crossing |
-| สถานะ | ดูที่หน้า GDP ใน God — เอกสารนี้ไม่เปลี่ยนสถานะ |
+| สถานะ | `accepted` — เจ้าของสั่งเปลี่ยนสถานะเป็น accepted ทั้งหมด 19 GDP แล้ว merge (t271u, 18 ธันวาคม 2026) |
 | วันที่ | 6 ธันวาคม 2026 (seed_rev 7: มติด่านแรก 4 ชิ้น, ขั้นต่ำ 1 ดาว, ด่านหลังเพิ่มน้ำหนัก) |
 | รหัสโมดูลที่เสนอ | `river-crossing` |
 | ถูกใช้โดย | EVENT-0002 คดี 02 «ลิ้นชักหมายเลข 7» — จุดเข้า ของที่ได้ และหลักรหัสอยู่ที่ GDP ของอีเวนต์ |
