@@ -4,7 +4,7 @@ legacy_id: GDP-0006
 title: ผัดกับย่า — ด่านเนื้อเรื่องบนจังหวะเดิม
 title_en: Stir-Fry with Grandma
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core, event-core, stirfry, rhythm, books]
 gdd_modules: []
@@ -26,7 +26,7 @@ kido_impl: https://gitlab.com/itio-io/kido-brain/-/tree/never-ending-story/never
 |---|---|
 | ประเภท | เกม (`minigame`) — ด่านเนื้อเรื่องบนเอนจินที่มีอยู่ ใช้ซ้ำได้ การผูกอีเวนต์อยู่ที่ GDP ของอีเวนต์ |
 | ชื่อภาษาอังกฤษ | Stir-Fry with Grandma |
-| สถานะ | `proposed` ในไฟล์ |
+| สถานะ | `accepted` — เจ้าของสั่งเปลี่ยนสถานะเป็น accepted ทั้งหมด 19 GDP แล้ว merge (t271u, 18 ธันวาคม 2026) |
 | วันที่ | 6 ธันวาคม 2026 (seed_rev 7: มติ t162u ล็อกจังหวะบทสอน หน้าหนังสือในเกม สถานะคลัง `want` และการใส่เส้นทางใน EVENT-0002) |
 | รหัสด่านที่เสนอ | แพ็ก `stirfry` บนเอนจิน `rhythm` — ด่านมื้อเย็นใช้รหัส `stirfry-dinner` (ตัวอย่างหลัก) ด่านดึกใช้ `stirfry-night` ได้ถ้าอีเวนต์ต้องการ ชุดชาร์ตอื่นเพิ่มในแพ็กได้ |
 | ถูกใช้โดย | EVENT-0002 คดี 02 «ลิ้นชักหมายเลข 7» (The Seventh Drawer) ใช้ด่าน `stirfry-dinner` |
