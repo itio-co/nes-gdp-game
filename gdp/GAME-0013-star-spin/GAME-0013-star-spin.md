@@ -14,7 +14,7 @@ created: 2026-12-18T21:25:00+07:00
 seed_rev: 2
 uses: []
 used_by: []
-pr_url:
+pr_url: https://github.com/itio-co/nes-gdp-game/pull/13
 kido_story:
 ---
 
