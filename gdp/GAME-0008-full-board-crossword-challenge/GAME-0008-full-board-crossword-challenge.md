@@ -4,7 +4,7 @@ legacy_id: GDP-0015
 title: ครอสเวิร์ดกระดานเต็ม — Crossword Duel
 title_en: Crossword Duel
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [crossword-challenge]
 gdd_modules: []
@@ -25,7 +25,7 @@ kido_story: https://gitlab.com/itio-io/kido-brain/-/tree/never-ending-story/neve
 |---|---|
 | ประเภท | เกม (`game`) — โมดูลเกมใหม่ในเมนูแข่งขัน แยกจากปริศนาอักษรไขว้สั้นในคดี 01 |
 | ชื่อภาษาอังกฤษ / ชื่อในเกม | Crossword Duel (ใช้ใน NES เท่านั้น) |
-| สถานะ | `proposed` ในไฟล์ — ยังไม่เปลี่ยนสถานะ GDP |
+| สถานะ | `accepted` — เจ้าของสั่งเปลี่ยนสถานะเป็น accepted ทั้งหมด 19 GDP แล้ว merge (t271u, 18 ธันวาคม 2026) |
 | วันที่ | 5 ธันวาคม 2026 (seed_rev 11: กฎปลดล็อกเมื่อผ่านครั้งแรก t138u) |
 | รหัสโมดูลที่เสนอ | `crossword-challenge` (ยังไม่ลง registry; ทางเลือก `crossword-duel` ให้เข้ากับชื่อในเกม) |
 | ใช้ | ไม่ผูก GDP อื่นในชั้น uses — ระบบห้องเป็นโครงสร้างกลางที่โมดูลเกมเรียกใช้ ไม่ได้อยู่ในโมดูลนี้ |
