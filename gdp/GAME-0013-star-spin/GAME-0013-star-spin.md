@@ -3,7 +3,7 @@ id: GAME-0013
 title: วงล้อลุ้นดาว — Star Spin
 title_en: Star Spin
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core, profile, settings, rules, gamification, item, share, star-spin]
 gdd_modules: []
@@ -24,7 +24,7 @@ kido_story:
 |---|---|
 | ประเภท | เกม (`game`) — เกมหลักแนว Wheel of Fortune แบบวงล้อสุ่มที่ตั้งชุดช่องได้ ใช้ได้ทั้งสุ่มรางวัลดาวและของในเกม และสุ่มหรือเลือกในงานปาร์ตี้ของครอบครัว |
 | ชื่อภาษาอังกฤษ / ชื่อในเกม | วงล้อลุ้นดาว / Star Spin (เจ้าของเลือก, t263u, 18 ธันวาคม 2026) |
-| สถานะ | `proposed` — เปิด PR ให้เจ้าของรีวิว ยังไม่ accept |
+| สถานะ | `accepted` — เจ้าของสั่งเปลี่ยนสถานะเป็น accepted ทั้งหมด 19 GDP แล้ว merge (t271u, 18 ธันวาคม 2026) |
 | วันที่ | 18 ธันวาคม 2026 (revision 2: ใส่ชื่อและมติเจ้าของทั้ง 7 ข้อ ตาม t263u, t264u และการ์ดตั้งค่า v1 กับการ์ดวิธีแจกดาว · revision 1: ร่างใหม่ทั้งฉบับเป็นวงล้อสุ่ม ตาม t262u และการ์ดแนวทางกับขอบเขต v1 · ร่างแรกเป็นเกมหมุนวงล้อทายวลี) |
 | รหัสโมดูล | `star-spin` ที่ `src/modules/star-spin/` เป็นงานของ Never Ending Game |
 | พึ่งพา | `profile` 0.1.0, `settings` 0.1.1, `gamification` 1.4.0 (ต้องเพิ่มสกุล `star` ใน server wallet), `item` 1.3.0, `share` 1.3.0 (ลิงก์และ QR แชร์วงล้อปาร์ตี้) · ตาราง D1 ใหม่สำหรับชุดวงล้อ วงล้อปาร์ตี้ของผู้เล่น โควตา และบันทึกการหมุน (migration ใหม่ ต้อง apply ตอน release) |
