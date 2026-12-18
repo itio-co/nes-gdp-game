@@ -4,7 +4,7 @@ legacy_id: GDP-0011
 title: ทางใครทางมัน — ลากทางเดินสีไม่ให้ตัดกัน
 title_en: Color Paths
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core, event-core, color-paths]
 gdd_modules: []
@@ -26,7 +26,7 @@ kido_story: https://gitlab.com/itio-io/kido-brain/-/tree/never-ending-story/neve
 | ประเภท | เกม (`game`) — กลไกใช้ซ้ำได้ การผูกอีเวนต์อยู่ที่ GDP ของอีเวนต์ |
 | ชื่อภาษาอังกฤษ | Color Paths |
 | ชื่อสำรองที่ยังเปิดอยู่ | เส้นทางสายรุ้ง / หกสีหกทาง |
-| สถานะ | `proposed` แยกมาจากสถานีใน EVENT-0005 ในรอบปรับโครงสร้างนี้ |
+| สถานะ | `accepted` — เจ้าของสั่งเปลี่ยนสถานะเป็น accepted ทั้งหมด 19 GDP แล้ว merge (t271u, 18 ธันวาคม 2026) |
 | วันที่ | 5 ธันวาคม 2026 (seed_rev 2: กฎปลดล็อกเมื่อผ่านครั้งแรก t138u) |
 | รหัสโมดูลที่เสนอ | `color-paths` |
 | ถูกใช้โดย | EVENT-0005 บ้านปริศนาของปู่ (สถานีบนตารางพื้นห้องของปู่), FEATURE-0001 โหมดช่วยกันเล่น |
