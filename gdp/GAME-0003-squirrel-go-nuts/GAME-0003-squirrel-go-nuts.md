@@ -4,7 +4,7 @@ legacy_id: GDP-0004
 title: กระรอกเก็บลูกไม้ในจำนวนก้าวจำกัด
 title_en: Squirrel Go Nuts
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core]
 gdd_modules: []
@@ -25,7 +25,7 @@ kido_story: https://gitlab.com/itio-io/kido-brain/-/tree/never-ending-story/neve
 |---|---|
 | ประเภท | เกม (`game`) — กลไกใช้ซ้ำได้ การผูกอีเวนต์อยู่ที่ GDP ของอีเวนต์ |
 | ชื่อภาษาอังกฤษ | Squirrel Go Nuts |
-| สถานะ | `proposed` ยังไม่ตัดสินใจรับเข้าเกม |
+| สถานะ | `accepted` — เจ้าของสั่งเปลี่ยนสถานะเป็น accepted ทั้งหมด 19 GDP แล้ว merge (t271u, 18 ธันวาคม 2026) |
 | วันที่ | 5 ธันวาคม 2026 (seed_rev 3: กฎปลดล็อกเมื่อผ่านครั้งแรก t138u) |
 | รหัสโมดูลที่เสนอ | `squirrel-go-nuts` |
 | อีเวนต์ | ยังไม่กำหนด ห้ามผูกเข้าคดีหรืออีเวนต์จนกว่า GDP อีเวนต์จะอ้างถึงเกมนี้ |
