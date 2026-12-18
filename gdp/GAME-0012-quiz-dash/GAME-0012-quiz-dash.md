@@ -3,7 +3,7 @@ id: GAME-0012
 title: ศึกตอบไว — Quiz Dash
 title_en: Quiz Dash
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core, profile, settings, rules, gamification, item, share, challenge, rooms, quiz-dash]
 gdd_modules: []
@@ -24,7 +24,7 @@ kido_story:
 |---|---|
 | ประเภท | เกม (`game`) — มินิเกมตอบคำถามแบบจับเวลา เล่นคนเดียวได้ และเล่นสดหลายคนในห้องเดียวกันได้ |
 | ชื่อภาษาอังกฤษ / ชื่อในเกม | ศึกตอบไว / Quiz Dash (เจ้าของเลือก, t261u, 18 ธันวาคม 2026) |
-| สถานะ | `proposed` — เปิด PR ให้เจ้าของรีวิว ยังไม่ accept |
+| สถานะ | `accepted` — เจ้าของสั่งเปลี่ยนสถานะเป็น accepted ทั้งหมด 19 GDP แล้ว merge (t271u, 18 ธันวาคม 2026) |
 | วันที่ | 18 ธันวาคม 2026 (revision 2: เจ้าของเลือกชื่อและตัดสินขอบเขต v1 ทั้ง 5 ข้อ ตาม t261u และการ์ดตั้งค่า v1 · ร่างแรกตามคำขอเจ้าของ t258u) |
 | รหัสโมดูล | `quiz-dash` ที่ `src/modules/quiz-dash/` ส่วนห้องสดเป็นโมดูลกลาง `rooms` แยก (ข้อ 11) |
 | พึ่งพา | `profile` 0.1.0, `rules` 0.1.0, `share` 1.3.0 (รหัสห้อง 6 ตัว, QR), `gamification` 1.4.0, `item` 1.3.0 · ห้องสดต้องเพิ่ม Durable Objects ซึ่งยังไม่มีใน Worker |
