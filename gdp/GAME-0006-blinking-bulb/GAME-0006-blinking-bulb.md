@@ -4,7 +4,7 @@ legacy_id: GDP-0007
 title: หลอดไฟกะพริบ — หมุนปุ่มให้จังหวะไฟตรงกัน
 title_en: Blinking Bulbs
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core, event-core, blinking-bulb]
 gdd_modules: []
@@ -26,7 +26,7 @@ kido_impl: https://gitlab.com/itio-io/kido-brain/-/tree/never-ending-story/never
 |---|---|
 | ประเภท | เกม (`game`) — กลไกใช้ซ้ำได้ การผูกอีเวนต์อยู่ที่ GDP ของอีเวนต์ |
 | ชื่อภาษาอังกฤษ | Blinking Bulbs |
-| สถานะ | `proposed` ยังไม่ตัดสินใจรับเข้าเกม |
+| สถานะ | `accepted` — เจ้าของสั่งเปลี่ยนสถานะเป็น accepted ทั้งหมด 19 GDP แล้ว merge (t271u, 18 ธันวาคม 2026) |
 | วันที่ | 5 ธันวาคม 2026 (seed_rev 3: กฎปลดล็อกเมื่อผ่านครั้งแรก t138u) |
 | รหัสโมดูลที่เสนอ | `blinking-bulb` |
 | ถูกใช้โดย | EVENT-0005 บ้านปริศนาของปู่ (Grandpa's Puzzle House) ในฐานะสถานีในโถง |
