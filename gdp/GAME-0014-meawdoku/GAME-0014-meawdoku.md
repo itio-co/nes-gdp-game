@@ -3,7 +3,7 @@ id: GAME-0014
 title: เหมียวดูกุ — Meawdoku
 title_en: Meawdoku
 type: minigame
-status: proposed
+status: accepted
 superseded_by:
 modules: [minigame-core, settings, rules, gamification, item, profile, event-core, rhythm, sudoku, meawdoku]
 gdd_modules: []
@@ -24,7 +24,7 @@ kido_story:
 |---|---|
 | ประเภท | เกม (`game`) — ปริศนาตรรกะแบบวางตัวละครหนึ่งตัวต่อแถว คอลัมน์ และพื้นที่สี ตามกติกาของเกม Hamdoku เปลี่ยนธีมเป็นน้องแมว ใช้ซูโดกุ (GAME-0011) เป็นฐานของโครงโมดูลและระบบรอบเกม |
 | ชื่อภาษาอังกฤษ / ชื่อในเกม | เหมียวดูกุ / Meawdoku (เจ้าของยืนยันชื่อไทย «เหมียวดูกุ» ในเธรด Slack, 19 ธันวาคม 2026 · คำขอแรกเขียนว่า «Meawoku (Cat)») |
-| สถานะ | `proposed` — ร่างให้เจ้าของรีวิว ยังไม่เปิด PR และยังไม่ accept |
+| สถานะ | `accepted` — เจ้าของ merge PR #14 และยืนยัน `status: accepted` (19 ธันวาคม 2026) |
 | วันที่ | 19 ธันวาคม 2026 (revision 2: ยืนยันชื่อไทย «เหมียวดูกุ» และเพิ่มแอนิเมชันเล็กๆ กับเสียงประกอบ ตามคำขอเจ้าของในเธรด Slack · revision 1: ร่างแรกจากคำขอของเจ้าของใน Slack) |
 | รหัสโมดูลที่เสนอ | `meawdoku` ที่ `src/modules/meawdoku/` เป็นโมดูลพี่น้องของ `sudoku` (ข้อ 14, คำถามข้อ 3) เป็นงานของ Never Ending Game |
 | พึ่งพา | `minigame-core` 1.13.5, `profile` 0.1.0, `rules` 0.1.0, `settings` 0.1.1 (LabHeader), `gamification` 1.5.1 (ความสำเร็จผ่านครั้งแรก), `event-core` 1.10.5 (การ์ดฝึกเล่น), `rhythm` 1.4.0 (ตัวสร้างเสียง Web Audio `playBlip` / `playNoise` ใช้ร่วมได้) · ใช้แนวทางของ `sudoku` 0.1.0 · ไม่ต้องมีตาราง D1 หรือ migration ใหม่ (ล่าสุดคือ `033_corporate_scope.sql`) |
